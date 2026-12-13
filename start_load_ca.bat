@@ -7,7 +7,7 @@
 set "AVD_NAME=Lab_TFM_API33"
 set "EMULATOR_PATH=C:\Users\prval\AppData\Local\Android\Sdk\emulator\emulator.exe"
 set "CERT_FILENAME=9a5ba575.0"
-set "PROXY_IP=192.168.0.96:8080"
+set "PROXY_IP=192.168.100.19:8080"
 
 set "CERT_PATH=%~dp0%CERT_FILENAME%"
 
